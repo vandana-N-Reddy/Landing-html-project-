@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Acme Landing — Simple, Fast, Beautiful</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header class="site-header">
+<nav class="nav container">
+<a class="logo" href="#">Acme</a>
+<ul class="nav-links">
+<li><a href="#features">Features</a></li>
+<li><a href="#pricing">Pricing</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<a class="btn btn-primary" href="#contact">Get Started</a>
+</nav>
+</header>
+<main>
+<section class="hero container" id="home">
+<div class="hero-text">
+<h1>Build faster. Ship often.</h1>
+<p>Beautiful static landing page served in a container — fully
+pipeline-ready.</p>
+<div class="hero-ctas">
+<a class="btn btn-primary" href="#pricing">Try Free</a>
+<a class="btn btn-light" href="#features">Learn More</a>
+</div>
+</div>
+<div class="hero-art">
+<div class="card">
+<h3>Fast, secure delivery</h3>
+<p>CI/CD + Docker + Kubernetes example.</p>
+</div>
+</div>
+</section>
+<section class="features" id="features">
+<div class="container">
+<h2>Features</h2>
+<div class="grid">
+<article class="feature">
+<h3>Responsive</h3>
+<p>Looks great on phones, tablets and desktops.</p>
+</article>
+<article class="feature">
+<h3>Dockerized</h3>
+<p>Simple Dockerfile using nginx to serve static files.</p>
+</article>
+<article class="feature">
+<h3>CI/CD Ready</h3>
+<p>Jenkinsfile included for build → push → deploy.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="pricing" id="pricing">
+<div class="container">
+<h2>Pricing</h2>
+<div class="grid pricing-grid">
+<div class="card price">
+<h3>Free</h3>
+<p class="big">₹0</p>
+<p>For personal testing and demos</p>
+<a class="btn btn-outline" href="#contact">Sign Up</a>
+</div>
+<div class="card price">
+<h3>Pro</h3>
+<p class="big">₹499/mo</p>
+<p>Pipeline + monitoring</p>
+<a class="btn btn-primary" href="#contact">Buy</a>
+</div>
+</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<div class="container contact-grid">
+<div>
+<h2>Contact us</h2>
+<p>Questions? Want help setting up the pipeline?</p>
+<p><strong>email:</strong> hello@acme.example</p>
+</div>
+<form class="contact-form" action="#" onsubmit="alert('Demo form —
+integrate a backend to submit') ; return false;">
+<input type="text" placeholder="Your name" required />
+<input type="email" placeholder="Your email" required />
+<textarea rows="4" placeholder="Message"></textarea>
+<button class="btn btn-primary" type="submit">Send</button>
+</form>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="year"></span> Acme — All rights reserved.</p>
+</div>
+</footer>
+<script>
+document.getElementById('year').innerText = new Date().getFullYear();
+</script>
+</body>
+</html>
